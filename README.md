@@ -1,6 +1,6 @@
 <a name="top"></a>
 
-![Ghostline • Black October • K-RAD AI PUNK. The chrome skull of the claimant under a crown of thirty-one live contacts.](Art/intro.svg)
+![Ghostline • Black October • K-RAD AI PUNK. The chrome skull of the claimant under a crown of thirty-one live contacts.](./intro.svg)
 
 <h1 align="center">GHOSTLINE　╱╱　BLACK OCTOBER</h1>
 <p align="center"><strong>THE RECORD CUT　 · 　A REAL-TIME FILM BY LUMINOSITY</strong><br>
@@ -449,7 +449,7 @@ The renderer interpolates adjacent samples and looks up the active speaker. This
 
 ## 06　╱　River Compact in seven movements
 
-![Quarter-second RMS of the clean score. Seven colored movements sit above the cast’s 68 timed dialogue cues.](Art/river.svg)
+![Quarter-second RMS of the clean score. Seven colored movements sit above the cast’s 68 timed dialogue cues.](./river.svg)
 
 <sub>ABOVE　/　CLEAN MUSIC, MONO RMS EVERY 250 ms　　BELOW　/　SPEAKER CUES　　[HOW THIS WAS MEASURED](Tech/scoremap.mjs)</sub>
 
@@ -616,8 +616,8 @@ Use `--in` for the intro and greetz, `--out` for the return sequence or `--still
 
 | Side | Terminal master | GitHub plate |
 |---|---|---|
-| A · 03:17 / November | [intro.ans](Art/intro.ans) | [intro.svg](Art/intro.svg) |
-| B · 03:17 / December | [outro.ans](Art/outro.ans) | [outro.svg](Art/outro.svg) |
+| A · 03:17 / November | [intro.ans](Art/intro.ans) | [intro.svg](./intro.svg) |
+| B · 03:17 / December | [outro.ans](Art/outro.ans) | [outro.svg](./outro.svg) |
 
 <details>
 <summary><strong>Inside the press</strong>　·　two pixels per character</summary>
@@ -649,7 +649,7 @@ Tools　·　Python, NumPy, SciPy, VTK, FFmpeg, Web Audio, WebGL 2 and Canvas
 
 ## 12　╱　Jack out
 
-![Open Line. A single boat slips between the raised leaves of the Fort Street Bridge, silhouetted against a striped orange sun.](Art/outro.svg)
+![Open Line. A single boat slips between the raised leaves of the Fort Street Bridge, silhouetted against a striped orange sun.](./outro.svg)
 
 > **AFTER THE CREDITS　／　A NOTE FROM THE SYSOP**
 >
